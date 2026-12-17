@@ -3,4 +3,4 @@
 ตัวอย่างเอกสาร (แทนที่ด้วยลิงก์ Docs ที่เผยแพร่แล้ว),doc,https://docs.google.com/document/d/e/REPLACE_ME/pub,2,Y
 ตัวอย่างโฟลเดอร์รูป (แทนที่ด้วยลิงก์โฟลเดอร์ Drive),folder,https://drive.google.com/drive/folders/REPLACE_ME,3,Y
 เมนูที่ซ่อนไว้,link,https://example.com,4,N
-ตัวอย่างหน้าแบบเว็บเดิม (ลิงก์ CSV ของแท็บเนื้อหา),page,https://docs.google.com/spreadsheets/d/e/REPLACE_ME/pub?gid=123&output=csv,5,Y
+ตัวอย่างหน้าแบบเว็บเดิม (ลิงก์ CSV ของแท็บเนื้อหา),menu,https://docs.google.com/spreadsheets/d/e/REPLACE_ME/pub?gid=123&output=csv,5,Y
